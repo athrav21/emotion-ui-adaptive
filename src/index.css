@@ -1,0 +1,204 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@layer base {
+  :root {
+    font-family: 'Inter', sans-serif;
+
+    --background: 0 0% 97%;
+    --foreground: 220 15% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 15% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 15% 15%;
+
+    --primary: 220 14% 30%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 10% 94%;
+    --secondary-foreground: 220 15% 15%;
+
+    --muted: 220 10% 94%;
+    --muted-foreground: 220 10% 50%;
+
+    --accent: 220 10% 90%;
+    --accent-foreground: 220 15% 15%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 90%;
+    --input: 220 13% 90%;
+    --ring: 220 14% 30%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    /* Emotion-specific tokens */
+    --emotion-glow: 220 14% 30% / 0.1;
+    --navbar: 0 0% 100%;
+    --navbar-foreground: 220 15% 15%;
+  }
+
+  /* HAPPY theme */
+  .theme-happy {
+    --background: 40 100% 95%;
+    --foreground: 30 60% 15%;
+    --card: 42 100% 98%;
+    --card-foreground: 30 60% 15%;
+    --primary: 36 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 45 100% 90%;
+    --secondary-foreground: 30 60% 15%;
+    --muted: 42 80% 92%;
+    --muted-foreground: 30 30% 45%;
+    --accent: 25 100% 60%;
+    --accent-foreground: 0 0% 100%;
+    --border: 42 60% 85%;
+    --input: 42 60% 85%;
+    --ring: 36 100% 50%;
+    --emotion-glow: 36 100% 50% / 0.15;
+    --navbar: 36 100% 50%;
+    --navbar-foreground: 0 0% 100%;
+  }
+
+  /* SAD theme */
+  .theme-sad {
+    --background: 215 40% 20%;
+    --foreground: 210 30% 90%;
+    --card: 215 35% 25%;
+    --card-foreground: 210 30% 90%;
+    --primary: 210 60% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 215 30% 30%;
+    --secondary-foreground: 210 30% 85%;
+    --muted: 215 25% 28%;
+    --muted-foreground: 210 20% 60%;
+    --accent: 210 50% 45%;
+    --accent-foreground: 0 0% 100%;
+    --border: 215 20% 32%;
+    --input: 215 20% 32%;
+    --ring: 210 60% 50%;
+    --emotion-glow: 210 60% 50% / 0.15;
+    --navbar: 215 40% 15%;
+    --navbar-foreground: 210 30% 85%;
+  }
+
+  /* ANGRY theme */
+  .theme-angry {
+    --background: 0 15% 10%;
+    --foreground: 0 10% 90%;
+    --card: 0 12% 14%;
+    --card-foreground: 0 10% 90%;
+    --primary: 0 80% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 10% 18%;
+    --secondary-foreground: 0 10% 80%;
+    --muted: 0 8% 16%;
+    --muted-foreground: 0 5% 55%;
+    --accent: 0 70% 45%;
+    --accent-foreground: 0 0% 100%;
+    --border: 0 10% 20%;
+    --input: 0 10% 20%;
+    --ring: 0 80% 50%;
+    --emotion-glow: 0 80% 50% / 0.2;
+    --navbar: 0 15% 8%;
+    --navbar-foreground: 0 10% 90%;
+  }
+
+  /* SURPRISE theme */
+  .theme-surprise {
+    --background: 280 60% 95%;
+    --foreground: 270 40% 15%;
+    --card: 290 50% 97%;
+    --card-foreground: 270 40% 15%;
+    --primary: 25 100% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 280 60% 90%;
+    --secondary-foreground: 270 40% 20%;
+    --muted: 285 40% 92%;
+    --muted-foreground: 270 20% 45%;
+    --accent: 270 70% 60%;
+    --accent-foreground: 0 0% 100%;
+    --border: 280 40% 85%;
+    --input: 280 40% 85%;
+    --ring: 25 100% 55%;
+    --emotion-glow: 270 70% 60% / 0.15;
+    --navbar: 270 70% 55%;
+    --navbar-foreground: 0 0% 100%;
+  }
+
+  /* FEAR theme */
+  .theme-fear {
+    --background: 250 30% 92%;
+    --foreground: 250 20% 20%;
+    --card: 248 35% 96%;
+    --card-foreground: 250 20% 20%;
+    --primary: 250 50% 60%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 30% 88%;
+    --secondary-foreground: 250 20% 25%;
+    --muted: 248 25% 90%;
+    --muted-foreground: 250 15% 50%;
+    --accent: 210 45% 65%;
+    --accent-foreground: 0 0% 100%;
+    --border: 250 20% 85%;
+    --input: 250 20% 85%;
+    --ring: 250 50% 60%;
+    --emotion-glow: 250 50% 60% / 0.12;
+    --navbar: 250 40% 50%;
+    --navbar-foreground: 0 0% 100%;
+  }
+
+  /* DISGUST theme */
+  .theme-disgust {
+    --background: 140 20% 96%;
+    --foreground: 140 15% 15%;
+    --card: 140 25% 99%;
+    --card-foreground: 140 15% 15%;
+    --primary: 145 60% 40%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 140 20% 92%;
+    --secondary-foreground: 140 15% 20%;
+    --muted: 140 15% 93%;
+    --muted-foreground: 140 10% 50%;
+    --accent: 150 50% 45%;
+    --accent-foreground: 0 0% 100%;
+    --border: 140 15% 88%;
+    --input: 140 15% 88%;
+    --ring: 145 60% 40%;
+    --emotion-glow: 145 60% 40% / 0.1;
+    --navbar: 145 50% 35%;
+    --navbar-foreground: 0 0% 100%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    transition: background-color 0.5s ease, color 0.3s ease;
+  }
+}
+
+@layer utilities {
+  .emotion-transition {
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
